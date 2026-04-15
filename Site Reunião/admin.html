@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel Administrativo - Pautas de Reunião</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .admin-container {
+            max-width: 800px;
+            margin: 20px auto;
+        }
+        .filter-section {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+        .filter-section input[type="date"] {
+            padding: 10px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+        }
+        .pauta-card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+            border-left: 8px solid #ccc;
+        }
+        .pauta-card.Clara { border-left-color: #fdd835; }
+        .pauta-card.Mariana { border-left-color: #1976d2; }
+        .info {
+            font-size: 14px;
+            color: #555;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        .info strong { color: #2c3e50; font-size: 16px; }
+        .badge {
+            display: inline-block;
+            background: #f0f2f5;
+            padding: 4px 10px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+            text-transform: uppercase;
+            margin-top: 5px;
+        }
+        .mensagem {
+            font-size: 16px;
+            line-height: 1.5;
+            color: #333;
+            white-space: pre-wrap;
+        }
+        .btn-admin {
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.2s;
+        }
+        .btn-filter { background-color: #1976d2; color: white; }
+        .btn-clear { background-color: #7f8c8d; color: white; }
+        #bloqueio {
+            position: fixed;
+            top: 0; left: 0;
+            width: 100%; height: 100%;
+            background: #f4f6f9;
+            z-index: 9999;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+        }
+        #campoSenha {
+            padding: 12px;
+            margin: 15px;
+            border-radius: 8px;
+            border: 1px solid #ccc;
+            width: 250px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body class="unified-page">
+
+    <div id="bloqueio">
+        <div style="display: flex; gap: 10px; margin-bottom: 20px;">
+            <img src="Clara Tecidos.jpeg" style="height: 50px;">
+            <img src="Mariana Tecidos.jpeg" style="height: 50px;">
+        </div>
+        <h3>Acesso Administrativo</h3>
+        <input type="password" id="campoSenha" placeholder="Digite a senha">
+        <button id="btnEntrar" class="btn-admin btn-filter">Entrar</button>
+    </div>
+
+    <div class="container admin-container">
+        <header>
+            <h1>📋 Painel de Pautas</h1>
+            <p>Organizado por ordem alfabética.</p>
+        </header>
+
+        <div class="filter-section">
+            <input type="date" id="filtroData">
+            <button class="btn-admin btn-filter" id="btnFiltrar">Filtrar por Dia</button>
+            <button class="btn-admin btn-clear" id="btnLimpar">Ver Todas</button>
+        </div>
+
+        <div id="listaPautas">
+            <p style="text-align: center; padding: 20px;">Aguardando login...</p>
+        </div>
+    </div>
+
+    <script type="module" src="admin.js"></script>
+</body>
+</html>

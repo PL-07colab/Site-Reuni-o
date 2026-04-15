@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pauta da Reunião - Clara & Mariana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="unified-page">
+
+    <div class="container unified-container">
+        <header>
+            <div class="combined-logos">
+                <img src="Clara Tecidos.jpeg" alt="Logo Clara" class="unified-logo">
+                <img src="Mariana Tecidos.jpeg" alt="Logo Mariana" class="unified-logo">
+            </div>
+            <h1>💡 Pauta da Reunião</h1>
+        </header>
+
+        <form id="feedbackFormUnified" class="feedback-form">
+            
+            <div class="input-group">
+                <label for="autor">Seu Nome:</label>
+                <input type="text" id="autor" placeholder="Digite seu nome aqui" required>
+            </div>
+
+            <div class="input-group">
+                <label for="loja">Selecione a Loja:</label>
+                <select id="loja" required>
+                    <option value="">Selecione...</option>
+                    <option value="Clara">Clara Tecidos & Malhas</option>
+                    <option value="Mariana">Mariana Tecidos & Malhas</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="categoria">Categoria:</label>
+                <select id="categoria" required>
+                    <option value="">Selecione...</option>
+                    <option value="Administração">Administração</option>
+                    <option value="Caixa">Caixa</option>
+                    <option value="Conferência">Conferência</option>
+                    <option value="Depósito">Depósito</option>
+                    <option value="Embalagem">Embalagem</option>
+                    <option value="Gerência">Gerência</option>
+                    <option value="Limpeza">Limpeza</option>
+                    <option value="Reposição">Reposição</option>
+                    <option value="Vendas">Vendas</option>
+                    <option value="Outros">Outros</option>
+                </select>
+            </div>
+
+            <div class="input-group">
+                <label for="mensagem">Sua mensagem:</label>
+                <textarea id="mensagem" rows="5" placeholder="Detalhe sua pauta aqui..." required></textarea>
+            </div>
+
+            <button type="submit" id="btnEnviar">Enviar Pauta</button>
+            
+        </form>
+    </div>
+    
+    <script type="module" src="script.js"></script>
+</body>
+</html>
